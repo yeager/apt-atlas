@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0b1020;
+  color: #edf2f7;
+}
+main {
+  padding: 24px;
+}
+header h1 {
+  margin: 0 0 8px;
+}
+.summary, .controls, .compare, .compare-toolbar {
+  margin: 16px 0;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+.controls label, .import-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+input, select, button {
+  border-radius: 10px;
+  border: 1px solid #31415f;
+  background: #11182d;
+  color: #edf2f7;
+  padding: 10px 12px;
+}
+button {
+  cursor: pointer;
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+.secondary-button {
+  background: #0f766e;
+  border-color: #0f766e;
+}
+.import-status {
+  min-width: 260px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #11182d;
+  border: 1px solid #31415f;
+  color: #cbd5e1;
+}
+.compare-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+.compare-toolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.graph-help {
+  color: #93c5fd;
+  font-size: 14px;
+}
+.compare {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.compare-card {
+  background: #11182d;
+  border-radius: 16px;
+  padding: 16px;
+}
+.compare-card h3 {
+  margin-top: 0;
+}
+.compare-card ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  max-height: 180px;
+  overflow: auto;
+}
+.compare-link {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: #93c5fd;
+  padding: 4px 0;
+}
+.compare-link:hover {
+  color: #f59e0b;
+}
+.atlas-wrap {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+}
+#atlas {
+  width: 100%;
+  min-height: 700px;
+  max-height: 78vh;
+  background: #11182d;
+  border-radius: 16px;
+  cursor: grab;
+  user-select: none;
+}
+#atlas.is-panning {
+  cursor: grabbing;
+}
+.details {
+  background: #11182d;
+  border-radius: 16px;
+  padding: 16px;
+  overflow: auto;
+}
+.detail-group {
+  margin-top: 14px;
+}
+.detail-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+.dependency-link {
+  text-align: left;
+  background: #0f172a;
+  border: 1px solid #31415f;
+  color: #dbeafe;
+}
+.dependency-link span {
+  color: #93c5fd;
+}
+.node {
+  fill: #60a5fa;
+  cursor: pointer;
+}
+.node.selected {
+  fill: #f59e0b;
+}
+.edge {
+  stroke: rgba(255,255,255,0.22);
+  stroke-width: 2;
+}
+.label {
+  fill: #dbeafe;
+  font-size: 12px;
+  text-anchor: middle;
+}

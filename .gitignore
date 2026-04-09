@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+/tmp/
+.DS_Store
+
+data/graph-state.json
+data/apt-atlas-screenshot.png
+data/apt-atlas-screenshot-2.png
+data/apt-atlas-verify.png
+data/apt-atlas-chrome-2.png
+/tmp/apt-atlas*.log

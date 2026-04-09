@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APT Atlas</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>APT Atlas</h1>
+      <p>Explore package relationships in Debian and Ubuntu.</p>
+    </header>
+
+    <section class="summary" id="summary"></section>
+
+    <section class="controls">
+      <form id="importForm" class="import-form">
+        <input type="file" id="packagesFile" accept=".txt,.packages,*/*">
+        <select id="sourceSelect">
+          <option value="debian">Debian</option>
+          <option value="ubuntu">Ubuntu</option>
+        </select>
+        <button type="submit">Import Packages file</button>
+        <button type="button" id="repoImportButton" class="secondary-button">Import repo indexes</button>
+        <button type="button" id="importAllButton" class="secondary-button">Import all</button>
+      </form>
+
+      <div id="importStatus" class="import-status">No recent import.</div>
+
+      <label>
+        Dataset
+        <select id="datasetSelect">
+          <option value="debian">Debian</option>
+          <option value="ubuntu">Ubuntu</option>
+        </select>
+      </label>
+
+      <label>
+        Search
+        <input type="search" id="searchInput" placeholder="apt, gnome, package name...">
+      </label>
+
+      <label>
+        Section
+        <select id="sectionSelect">
+          <option value="">All sections</option>
+        </select>
+      </label>
+
+      <label>
+        Graph size
+        <select id="graphLimitSelect">
+          <option value="300">300</option>
+          <option value="1200" selected>1200</option>
+          <option value="2500">2500</option>
+        </select>
+      </label>
+
+      <label>
+        Highlight package
+        <select id="packageSelect"></select>
+      </label>
+    </section>
+
+    <section class="compare-toolbar">
+      <label>
+        Compare search
+        <input type="search" id="compareSearchInput" placeholder="package name in compare lists...">
+      </label>
+      <div class="graph-help">Drag to pan. Scroll to zoom. Click packages in compare/details to jump.</div>
+    </section>
+
+    <section class="compare" id="compare"></section>
+
+    <section class="atlas-wrap">
+      <svg id="atlas" viewBox="0 0 1000 700" aria-label="Package dependency map"></svg>
+      <aside id="details" class="details">
+        <h2>Package details</h2>
+        <p>Select a package node.</p>
+      </aside>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

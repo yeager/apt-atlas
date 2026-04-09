@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "apt", "label": "apt", "section": "admin", "description": "Command line package manager", "x": 180, "y": 120},
+    {"id": "dpkg", "label": "dpkg", "section": "admin", "description": "Debian package manager base", "x": 420, "y": 120},
+    {"id": "gnome-software", "label": "gnome-software", "section": "gnome", "description": "Browse and install software", "x": 700, "y": 180},
+    {"id": "appstream", "label": "appstream", "section": "libs", "description": "Software metadata index", "x": 700, "y": 360},
+    {"id": "synaptic", "label": "synaptic", "section": "admin", "description": "GTK package manager", "x": 180, "y": 360},
+    {"id": "ubuntu-desktop", "label": "ubuntu-desktop", "section": "metapackages", "description": "Ubuntu desktop metapackage", "x": 420, "y": 540}
+  ],
+  "edges": [
+    {"source": "apt", "target": "dpkg"},
+    {"source": "gnome-software", "target": "appstream"},
+    {"source": "synaptic", "target": "apt"},
+    {"source": "ubuntu-desktop", "target": "gnome-software"},
+    {"source": "ubuntu-desktop", "target": "apt"}
+  ]
+}
